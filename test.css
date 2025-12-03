@@ -1,0 +1,394 @@
+/* ОБНОВЛЁННОЕ: базовые настройки высоты */
+html,
+body {
+    height: 100%;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    min-height: 100vh;   /* держим страницу в пределах высоты окна */
+    padding: 20px;
+    gap: 20px;
+
+    font-family: "Ubuntu", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #F2F6F9;
+    color: #030E1C;
+}
+
+/* Шапка страницы (Николай + иконки справа) */
+.page-header {
+        flex-shrink: 0;
+}
+
+.header-inner {
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #d8e4ff;
+}
+
+.header-name {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.header-rating {
+    font-size: 14px;
+    color: #4B5563;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.header-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+}
+
+/* Основная сетка: меню слева + контент справа */
+.center {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 1fr minmax(0, 4fr);
+    gap: 20px;
+
+    flex: 1;        /* занять всё оставшееся место по высоте */
+    min-height: 0;  /* позволить блоку ужиматься по высоте */
+}
+
+/* Левое меню — растягиваем на всю высоту строки и даём скролл */
+.side-menu {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+
+    max-height: 100%;
+    overflow-y: auto;    /* если не влезает — скролл внутри меню */
+
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-user {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 16px;
+}
+
+.menu-user-name {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.menu-user-rating {
+    font-size: 14px;
+    color: #4B5563;
+}
+
+.menu-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.menu-item {
+    padding: 10px 12px;
+    border-radius: 12px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.menu-item--active {
+    background: #E3F2FF;
+    color: #1366D6;
+    font-weight: 500;
+}
+
+/* Правая часть: две колонки, тоже фиксируем высоту */
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 2fr);
+    gap: 24px;
+    height: 100%;     /* та же высота, что и у строки grid в center */
+    min-height: 0;
+}
+/* Колонки контента могут прокручиваться независимо */
+.column{
+    min-height: 0;
+    overflow-y: auto;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    ::-webkit-scrollbar { display: none; }
+}
+
+
+/* Общий стиль карточек */
+.card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.card-link {
+    font-size: 14px;
+    color: #2F80ED;
+}
+
+/* Карточки мероприятий в списках */
+.event-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.event-card {
+    display: flex;
+    grid-template-columns: 120px minmax(0, 1fr);
+    gap: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    background: #F4F7FB;
+}
+
+.event-thumb {
+    aspect-ratio: 1/1;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #dbeafe;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.event-inf {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+
+.event-main-title {
+    width: 100%;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.event-meta {
+    font-size: 13px;
+    color: #4B5563;
+    margin-bottom: 4px;
+}
+
+.event-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.tag {
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: #E5E7EB;
+}
+
+.tag--type-green {
+    background: #DCFCE7;
+    color: #15803D;
+}
+
+.tag--type-purple {
+    background: #EDE9FE;
+    color: #6D28D9;
+}
+
+/* Блок активности */
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.activity-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+    border-radius: 14px;
+    background: #F4F7FB;
+    font-size: 14px;
+}
+
+.activity-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Сервисы */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.service-tile {
+    height: 80px;
+    border-radius: 16px;
+    background: #EEF3FF;
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+    font-size: 13px;
+}
+
+/* Правая колонка: Мои мероприятия */
+.section-subtitle {
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+.right-column .event-card {
+    grid-template-columns: 100px minmax(0, 1fr);
+}
+
+/* Небольшая адаптивность */
+@media (max-width: 1024px) {
+    .center {
+        grid-template-columns: 1fr;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* mobile bottom nav */
+.mobile-nav {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 72px;
+    padding: 10px 18px;
+    background: #ffffff;
+    border-top: 1px solid #E5E7EB;
+    box-shadow: 0 -4px 12px rgba(15, 23, 42, 0.06);
+    z-index: 100;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.mobile-nav-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+
+    text-decoration: none;
+    color: #4B5563;
+    font-size: 12px;
+}
+
+.mobile-nav-item--active {
+    color: #1366D6;
+    font-weight: 600;
+}
+
+.mobile-nav-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #E6F0FF, #D8E4FF);
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+}
+
+/* mobile layout adjustments */
+@media (max-width: 1024px) {
+    .center {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .content {
+        height: auto;
+        min-height: auto;
+        gap: 12px;
+    }
+
+    .column {
+        overflow: visible;
+        max-height: none;
+    }
+
+    .side-menu {
+        max-height: none;
+        overflow: visible;
+    }
+
+    body {
+        padding-bottom: 110px; /* place for fixed bottom nav */
+    }
+
+    .mobile-nav {
+        display: flex;
+    }
+}

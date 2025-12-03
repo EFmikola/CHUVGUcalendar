@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЧувГУ Календарь — Главная</title>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="test.css">
+</head>
+
+<body>
+
+    <!-- Верхняя шапка -->
+    <div class="page-header">
+        <div class="header-inner">
+            <div class="header-left">
+                <div class="header-avatar"></div>
+                <div>
+                    <div class="header-name">Николай</div>
+                    <div class="header-rating">Рейтинг: 521 ★</div>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="header-icon"></div>
+                <div class="header-icon"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Основная сетка -->
+    <div class="center">
+        <!-- Левое меню -->
+        <aside class="side-menu">
+            <div class="menu-user">
+                <div class="menu-user-name">Николай</div>
+                <div class="menu-user-rating">Рейтинг: 521 ★</div>
+            </div>
+
+            <nav class="menu-nav">
+                <div class="menu-item menu-item--active">Главная</div>
+                <div class="menu-item">Афиша мероприятий</div>
+                <div class="menu-item">Мои мероприятия</div>
+                <div class="menu-item">Рейтинги и активность</div>
+                <div class="menu-item">Справки и достижения</div>
+                <div class="menu-item">Настройки профиля</div>
+            </nav>
+        </aside>
+
+        <!-- Правая часть: две колонки -->
+        <main class="content">
+            <!-- Центральная колонка (как на скрине слева) -->
+            <section class="column">
+                <!-- Рекомендованные мероприятия -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Рекомендованные мероприятия</h2>
+                        <span class="card-link">Все</span>
+                    </div>
+                    <div class="event-list">
+                        <article class="event-card">
+                            <div class="event-thumb">обложка</div>
+                            <div class="event-inf">
+                                <div class="event-main-title">
+                                    Открытая лекция «Искусственный интеллект в&nbsp;повседневности»
+                                </div>
+                                <div class="event-meta">
+                                    чт 06.11.25 10:00–11:30 · Корпус Б, ауд. 205
+                                </div>
+                                <div class="event-tags">
+                                    <span class="tag">★ баллы</span>
+                                    <span class="tag">QR-код</span>
+                                    <span class="tag tag--type-green">Научное</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="event-card">
+                            <div class="event-thumb">обложка</div>
+                            <div>
+                                <div class="event-main-title">
+                                    Турнир по настольному теннису среди факультетов
+                                </div>
+                                <div class="event-meta">
+                                    пт 07.11.25 14:00–16:00 · Спортзал №1
+                                </div>
+                                <div class="event-tags">
+                                    <span class="tag">★ баллы</span>
+                                    <span class="tag tag--type-purple">Спортивное</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="event-card">
+                            <div class="event-thumb">обложка</div>
+                            <div>
+                                <div class="event-main-title">
+                                    Мастер-класс «Создание личного бренда для студентов»
+                                </div>
+                                <div class="event-meta">
+                                    сб 08.11.25 13:00–15:00 · Корпус Г, ауд. 312
+                                </div>
+                                <div class="event-tags">
+                                    <span class="tag">★ баллы</span>
+                                    <span class="tag">Справка</span>
+                                    <span class="tag tag--type-purple">Творческое</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Активность -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Активность</h2>
+                        <span class="card-link">Подробнее</span>
+                    </div>
+
+                    <div class="activity-list">
+                        <div class="activity-row">
+                            <div class="activity-label">
+                                <span>✅</span>
+                                <span>Активный участник</span>
+                            </div>
+                            <span>531 Б</span>
+                        </div>
+                        <div class="activity-row">
+                            <div class="activity-label">
+                                <span>🏅</span>
+                                <span>27-й в рейтинге факультета</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Сервисы -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Сервисы</h2>
+                    </div>
+                    <div class="services-grid">
+                        <div class="service-tile">Афиша мероприятий</div>
+                        <div class="service-tile">Мои мероприятия</div>
+                        <div class="service-tile">Рейтинг и активность</div>
+                        <div class="service-tile">Справки</div>
+                        <div class="service-tile">Достижения</div>
+                        <div class="service-tile">ЛК студента</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Правая колонка «Мои мероприятия» -->
+            <section class="column">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Мои мероприятия</h2>
+                        <span class="card-link">Все</span>
+                    </div>
+
+                    <div class="section-subtitle">Предстоящие</div>
+                    <div class="event-list">
+                        <article class="event-card">
+                            <div class="event-thumb">фото</div>
+                            <div>
+                                <div class="event-main-title">
+                                    Добровольческая акция «Чистый кампус»
+                                </div>
+                                <div class="event-meta">
+                                    вс 02.11.25 12:00–13:30 · Площадь перед корпусом Г
+                                </div>
+                                <div class="event-tags">
+                                    <span class="tag">QR-код</span>
+                                    <span class="tag tag--type-green">Волонтёрское</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="event-card">
+                            <div class="event-thumb">фото</div>
+                            <div>
+                                <div class="event-main-title">
+                                    Тренировка сборной ЧувГУ по волейболу
+                                </div>
+                                <div class="event-meta">
+                                    пн 03.11.25 15:00–16:30 · Спортзал №2
+                                </div>
+                                <div class="event-tags">
+                                    <span class="tag">★ баллы</span>
+                                    <span class="tag tag--type-purple">Спортивное</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="event-card">
+                            <div class="event-thumb">фото</div>
+                            <div>
+                                <div class="event-main-title">
+                                    Лекция «Построение карьеры в IT: путь джуна»
+                                </div>
+                                <div class="event-meta">
+                                    чт 05.11.25 17:00–18:30 · Корпус Е, ауд. 208
+                                </div>
+                                <div class="event-tags">
+                                    <span class="tag">★ баллы</span>
+                                    <span class="tag tag--type-green">Научное</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="section-subtitle">Прошедшие</div>
+                    <div class="event-list">
+                        <article class="event-card">
+                            <div class="event-thumb">фото</div>
+                            <div>
+                                <div class="event-main-title">
+                                    Интерактивный квиз «Знаешь ли ты ЧувГУ?»
+                                </div>
+                                <div class="event-meta">
+                                    чт 31.10.25 16:00–17:30 · Корпус В, актовый зал
+                                </div>
+                                <div class="event-tags">
+                                    <span class="tag">Оставить отзыв</span>
+                                    <span class="tag">Развлекательное</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+
+<!-- mobile bottom nav -->
+<nav class="mobile-nav">
+    <a class="mobile-nav-item mobile-nav-item--active" href="#">
+        <span class="mobile-nav-icon"></span>
+        <span class="mobile-nav-label">Главная</span>
+    </a>
+    <a class="mobile-nav-item" href="#">
+        <span class="mobile-nav-icon"></span>
+        <span class="mobile-nav-label">Мероприятия</span>
+    </a>
+    <a class="mobile-nav-item" href="#">
+        <span class="mobile-nav-icon"></span>
+        <span class="mobile-nav-label">Сервисы</span>
+    </a>
+    <a class="mobile-nav-item" href="#">
+        <span class="mobile-nav-icon"></span>
+        <span class="mobile-nav-label">Профиль</span>
+    </a>
+</nav>
+
+</html>
